@@ -1,6 +1,6 @@
-"""Entry for make.fun bounty: One Line, One Whole Story (u-quick-wren-74-4139-one-line-one-whole-story-dc69208a).
+"""Entry for make.fun bounty: One Line, One Whole Story.
 
-Prints exactly one line: the entry.
+Prints exactly one line: the entry — a whole tiny story in one line.
 """
 
 LINE = "When the last lighthouse keeper's daughter finally switched off the light her father had tended for forty years, the ships stayed away — and so, at last, did his ghost."
